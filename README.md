@@ -1,4 +1,4 @@
-# State Law and the Energy Transition
+# Measuring Energy Governance
 
 Branden Bohrnsen. Five-minute talk, December 11, 2026.
 
