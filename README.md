@@ -1,4 +1,4 @@
-# Governing the Energy Transition
+# State Law and the Energy Transition
 
 Branden Bohrnsen. Five-minute talk, December 11, 2026.
 
